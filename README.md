@@ -34,6 +34,10 @@ Prepare the title, description, and link before you start. A short, benefit-focu
 - **Professional look:** a title, description, video, and destination link together look like a polished card rather than a plain upload.
 - **No ad spend required for the post:** the card is prepared in Ads Manager, then published organically to your timeline with the extension.
 
+![Example post on X – 1.8M views](https://fixrin.xyz/wp-content/uploads/2026/12/Screenshot_2026-12-01_105929.png)
+
+*Example post on X – 1.8M views*
+
 ## Tips
 
 - Put the most important visual or message in the first few seconds, because viewers decide quickly whether to keep watching or tap.
@@ -42,6 +46,10 @@ Prepare the title, description, and link before you start. A short, benefit-focu
 - Add captions or on-screen text when possible, since many people watch with the sound off.
 - Do not overload the description. One clear benefit and one clear action usually perform better than several competing messages.
 - After publishing, pin or repost your best clickable video so new profile visitors see it first.
+
+## Get the X Traffic Extension
+
+Posts like the example above are made with our extension. It publishes the saved ads.x.com card to your timeline. To get it, message us on WhatsApp: https://wa.me/923209637250
 
 ## Get Started
 
