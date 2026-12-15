@@ -17,7 +17,7 @@ You need five things: an X account, a video worth watching, the website, product
 3. Upload the video and click Confirm to save it. Check that the thumbnail, title, and destination link all match before you move on.
 4. The X Traffic Extension then publishes the video card with the clickable link directly to your timeline and profile. No ad spend is needed for the post to appear as an organic post on your account.
 
-![Example X video post with a clickable link](../images/example-x-post.png)
+![Example X video post with a clickable link](../images/Screenshot_2026-12-04_093433.png)
 
 The screenshot above shows the idea in action: the video is the attraction, and the link underneath is the doorway. That combination is what turns casual scrolling into measurable shop traffic.
 
