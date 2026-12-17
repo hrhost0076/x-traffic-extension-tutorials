@@ -30,7 +30,7 @@ Upload your demo video, let it process, and click Confirm to save. Keep the vide
 ### Step 4: Publish with the X Traffic Extension
 The X Traffic Extension publishes the video card with the clickable link directly to your timeline and profile. Your post now looks like a polished ad-style card, but it lives as a regular post your followers can like, reply to, and repost — with the link attached every time.
 
-![Example post on X with a clickable link](../images/example-screenshot.png)
+![Example post on X with a clickable link](../images/Screenshot_2026-12-04_093433.png)
 
 *Example post on X with a clickable link under the video.*
 
